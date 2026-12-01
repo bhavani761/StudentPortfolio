@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Resume | Bhavani</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .resume-container {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 35px;
+            background: white;
+            color: #333;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .resume-header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #8e44ad;
+        }
+
+        .resume-photo img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #8e44ad;
+        }
+
+        .resume-header h1 {
+            color: #8e44ad;
+            margin-top: 15px;
+        }
+
+        .resume-block {
+            margin-top: 25px;
+        }
+
+        .resume-block h2 {
+            color: #8e44ad;
+            border-bottom: 2px solid #8e44ad;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        .resume-block h3 {
+            margin-top: 15px;
+            color: #444;
+        }
+
+        .resume-block p,
+        .resume-block li {
+            line-height: 1.7;
+        }
+
+        .resume-block ul {
+            padding-left: 25px;
+        }
+
+        .download-btn {
+            background: #8e44ad;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        .download-btn:hover {
+            background: #6c3483;
+        }
+
+        @media print {
+            header,
+            footer,
+            .download-btn,
+            .section-title {
+                display: none;
+            }
+
+            .resume-container {
+                box-shadow: none;
+                margin: 0;
+                max-width: 100%;
+            }
+
+            body {
+                background: white;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Bhavani<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="resume.html" class="active">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Resume Section -->
+
+    <section class="resume-section">
+
+        <div class="section-title">
+
+            <h1>My <span>Resume</span></h1>
+
+            <p>My professional profile and qualifications.</p>
+
+            <button onclick="window.print()" class="download-btn">
+                Download / Print Resume
+            </button>
+
+        </div>
+
+
+        <div class="resume-container">
+
+
+            <!-- Resume Header -->
+
+            <div class="resume-header">
+
+                <div class="resume-photo">
+                    <img src="images/profile.jpg" alt="Bhavani Resume Photo">
+                </div>
+
+                <h1>BHAVANI</h1>
+
+                <h3>Computer Science Engineering Student</h3>
+
+                <p>
+                    Hassan, Karnataka
+                </p>
+
+                <p>
+                    Email: bhavanib98025@gmail.com
+                </p>
+
+                <p>
+                    Phone: +91 7204649826
+                </p>
+
+                <p>
+                    GitHub: github.com/bhavani761
+                </p>
+
+            </div>
+
+
+            <!-- Career Objective -->
+
+            <div class="resume-block">
+
+                <h2>CAREER OBJECTIVE</h2>
+
+                <p>
+                    Motivated Computer Science Engineering student
+                    interested in software development, programming
+                    and emerging technologies.
+
+                    Seeking opportunities to apply technical knowledge,
+                    improve professional skills and contribute to
+                    innovative software solutions.
+                </p>
+
+            </div>
+
+
+            <!-- Education -->
+
+            <div class="resume-block">
+
+                <h2>EDUCATION</h2>
+
+                <h3>Bachelor of Engineering</h3>
+
+                <p>Computer Science and Engineering</p>
+
+                <p>Rajeev Institute of Technology, Hassan</p>
+
+                <p>Currently Pursuing</p>
+
+                <h3>Pre-University Education</h3>
+
+                <p>Govt Girls PU College - 2024</p>
+
+                <h3>SSLC / 10th Standard</h3>
+
+                <p>Govt High School Ankanahalli - 2022</p>
+
+            </div>
+
+
+            <!-- Technical Skills -->
+
+            <div class="resume-block">
+
+                <h2>TECHNICAL SKILLS</h2>
+
+                <ul>
+                    <li><strong>Programming:</strong> Python, C, Java</li>
+                    <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript</li>
+                    <li><strong>Database:</strong> MySQL, SQLite</li>
+                    <li><strong>Frameworks:</strong> Flask, Bootstrap</li>
+                    <li><strong>Tools:</strong> Git, GitHub, VS Code</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Academic Projects -->
+
+            <div class="resume-block">
+
+                <h2>ACADEMIC PROJECTS</h2>
+
+                <h3>1. CampusConnect</h3>
+
+                <p>
+                    Developed a college community platform for events,
+                    learning materials and student activities using
+                    Python Flask and SQLite.
+                </p>
+
+                <h3>2. TourAI</h3>
+
+                <p>
+                    Developed a travel planning website with destination
+                    exploration, accommodation, food and budget planning.
+                </p>
+
+                <h3>3. SmartAI Assistant</h3>
+
+                <p>
+                    Created a web-based AI assistant using Python,
+                    Flask and Ollama.
+                </p>
+
+                <h3>4. Compulsory Health Emergency Response</h3>
+
+                <p>
+                    Developing a healthcare emergency response system
+                    to connect patients with matching blood group donors
+                    and notify the in-charge person.
+                </p>
+
+                <h3>5. AI Life Saver</h3>
+
+                <p>
+                    Developed a road safety application using Python,
+                    OpenCV and YOLO-based vehicle detection.
+                </p>
+
+            </div>
+
+
+            <!-- Achievements -->
+
+            <div class="resume-block">
+
+                <h2>ACHIEVEMENTS</h2>
+
+                <ul>
+                    <li>Participated in CODESTORM 2026 website-building challenge.</li>
+                    <li>Developed multiple academic and personal projects.</li>
+                    <li>Continuously learning modern technologies.</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Personal Strengths -->
+
+            <div class="resume-block">
+
+                <h2>PERSONAL STRENGTHS</h2>
+
+                <ul>
+                    <li>Problem Solving</li>
+                    <li>Quick Learning</li>
+                    <li>Teamwork</li>
+                    <li>Creativity</li>
+                    <li>Time Management</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Hobbies -->
+
+            <div class="resume-block">
+
+                <h2>HOBBIES & INTERESTS</h2>
+
+                <ul>
+                    <li>Learning new technologies</li>
+                    <li>Dancing</li>
+                    <li>Programming and coding</li>
+                    <li>Reading technical articles</li>
+                    <li>Developing creative projects</li>
+                    <li>Listening to music</li>
+                </ul>
+
+            </div>
+
+
+            <!-- Languages Known -->
+
+            <div class="resume-block">
+
+                <h2>LANGUAGES KNOWN</h2>
+
+                <ul>
+                    <li>Kannada</li>
+                    <li>English</li>
+                    
+                </ul>
+
+            </div>
+
+
+            <!-- Declaration -->
+
+            <div class="resume-block">
+
+                <h2>DECLARATION</h2>
+
+                <p>
+                    I hereby declare that the information provided above
+                    is true and correct to the best of my knowledge
+                    and belief.
+                </p>
+
+                <br>
+
+                <p><strong>Place:</strong> Hassan</p>
+
+                <p><strong>Name:</strong> Bhavani</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Bhavani | All Rights Reserved</p>
+
+    </footer>
+
+</body>
+
+</html>

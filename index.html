@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bhavani | Student Portfolio</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Green and Violet Theme -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5fff9;
+            color: #222;
+        }
+
+        .navbar {
+            width: 100%;
+            min-height: 75px;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white !important;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #00875a !important;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #006b50 !important;
+            font-weight: bold;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #7138c8 !important;
+        }
+
+        .home-section {
+            min-height: 88vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 8%;
+            background: linear-gradient(
+                120deg,
+                #e5fff4,
+                #eee7ff,
+                #f9f4ff
+            );
+        }
+
+        .home-container {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 60px;
+        }
+
+        .home-content {
+            flex: 1;
+        }
+
+        .home-content h3 {
+            color: #7138c8;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .home-content h1 {
+            font-size: 65px;
+            color: #006b50;
+            margin-bottom: 20px;
+        }
+
+        .home-content h2 {
+            font-size: 28px;
+            color: #7138c8;
+            margin-bottom: 25px;
+        }
+
+        .home-content p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+        .home-buttons {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            border-radius: 35px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(
+                120deg,
+                #00a878,
+                #7138c8
+            );
+            color: white;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #7138c8;
+            border: 2px solid #7138c8;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .home-image {
+            flex: 0 0 350px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .home-image img {
+            width: 350px;
+            height: 350px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 50%;
+            border: 8px solid white;
+            outline: 5px solid #7138c8;
+            box-shadow: 0 10px 35px rgba(113, 56, 200, 0.25);
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: #006b50;
+            color: white;
+        }
+
+        @media (max-width: 1000px) {
+            .navbar {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+
+            .home-container {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .home-content h1 {
+                font-size: 48px;
+            }
+
+            .home-buttons {
+                justify-content: center;
+            }
+
+            .home-image {
+                flex-basis: auto;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .home-image img {
+                width: 240px;
+                height: 240px;
+            }
+
+            .home-content h1 {
+                font-size: 38px;
+            }
+
+            .home-content h2 {
+                font-size: 22px;
+            }
+
+            .nav-links {
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            Bhavani.
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- Home Section -->
+    <section class="home-section">
+
+        <div class="home-container">
+
+            <!-- Profile Information -->
+            <div class="home-content">
+
+                <h3>Hello, Welcome to My Portfolio!</h3>
+
+                <h1>I'm Bhavani</h1>
+
+                <h2>Computer Science Engineering Student</h2>
+
+                <p>
+                    I am a passionate Computer Science Engineering
+                    student interested in programming, web development,
+                    artificial intelligence and innovative technologies.
+
+                    I enjoy learning new technologies and developing
+                    real-world projects to improve my technical skills.
+                </p>
+
+                <div class="home-buttons">
+
+                    <a href="about.html" class="btn btn-primary">
+                        About Me
+                    </a>
+
+                    <a href="resume.html" class="btn btn-secondary">
+                        My Resume
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Profile Photo -->
+            <div class="home-image">
+
+                <img
+                    src="./images/profile.jpg"
+                    alt="Bhavani Profile Photo"
+                >
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © <span id="year">2026</span> Bhavani | Student Portfolio
+        </p>
+    </footer>
+
+
+    <!-- JavaScript Connection -->
+    <script src="./js/script.js"></script>
+
+</body>
+</html>
