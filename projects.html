@@ -1,15 +1,12 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>My Projects | Bhavani</title>
 
     <style>
-
         * {
             margin: 0;
             padding: 0;
@@ -124,6 +121,7 @@
             display: flex;
             flex-wrap: wrap;
             gap: 9px;
+            margin-bottom: 25px;
         }
 
         .technologies span {
@@ -135,15 +133,31 @@
             font-weight: bold;
         }
 
+        .demo-btn {
+            display: inline-block;
+            background: linear-gradient(90deg, #008f68, #713bc1);
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .demo-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 15px rgba(80,40,150,0.25);
+        }
+
         footer {
             background: #25213b;
             color: white;
             text-align: center;
             padding: 25px;
+            line-height: 1.8;
         }
 
         @media(max-width: 768px) {
-
             .projects-container {
                 grid-template-columns: 1fr;
             }
@@ -155,164 +169,163 @@
             .hero h1 {
                 font-size: 32px;
             }
-
         }
-
     </style>
-
 </head>
 
 <body>
 
-    <header>
+<header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="education.html">Education</a>
-            <a href="skills.html">Skills</a>
-            <a href="projects.html">Projects</a>
-            <a href="resume.html">Resume</a>
-            <a href="contact.html">Contact</a>
-        </nav>
+<section class="hero">
+    <h1>My Projects 🚀</h1>
+    <p>
+        Welcome to my project portfolio!
+        <br>
+        Explore my projects and try their live demonstrations.
+    </p>
+</section>
 
-    </header>
+<section class="projects-section">
 
-    <section class="hero">
+    <h2 class="section-title">My Featured Projects</h2>
 
-        <h1>My Projects 🚀</h1>
+    <div class="projects-container">
 
-        <p>
-            Welcome to my project portfolio!
-            <br>
-            Here are four projects I have developed using different technologies.
-        </p>
+        <!-- PROJECT 1 -->
 
-    </section>
+        <div class="project-card">
+            <div class="project-icon">🤖</div>
+            <h2>SmartAI_Assistant</h2>
 
-    <section class="projects-section">
+            <p>
+                A local AI chatbot application designed to answer
+                user questions, provide information and assist
+                users through an interactive web-based interface.
+            </p>
 
-        <h2 class="section-title">My Featured Projects</h2>
+            <div class="tech-title">Technologies Used</div>
 
-        <div class="projects-container">
-
-            <!-- PROJECT 1 -->
-
-            <div class="project-card">
-
-                <div class="project-icon">🤖</div>
-
-                <h2>SmartAI_Assistant</h2>
-
-                <p>
-                    A local AI chatbot application designed to answer
-                    user questions, provide information and assist
-                    users through an interactive web-based interface.
-                </p>
-
-                <div class="tech-title">Technologies Used</div>
-
-                <div class="technologies">
-                    <span>Python</span>
-                    <span>Flask</span>
-                    <span>Ollama</span>
-                    <span>JavaScript</span>
-                </div>
-
+            <div class="technologies">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Ollama</span>
+                <span>JavaScript</span>
             </div>
 
-            <!-- PROJECT 2 -->
-
-            <div class="project-card">
-
-                <div class="project-icon">📰</div>
-
-                <h2>Fake News Detection</h2>
-
-                <p>
-                    A machine learning project that analyzes news
-                    content and classifies information as real or fake
-                    using text processing and machine learning techniques.
-                </p>
-
-                <div class="tech-title">Technologies Used</div>
-
-                <div class="technologies">
-                    <span>Python</span>
-                    <span>Flask</span>
-                    <span>Machine Learning</span>
-                    <span>TF-IDF</span>
-                    <span>SQLite</span>
-                </div>
-
-            </div>
-
-            <!-- PROJECT 3: NAMMANOTICE -->
-
-            <div class="project-card">
-
-                <div class="project-icon">📢</div>
-
-                <h2>NammaNotice</h2>
-
-                <p>
-                    A citizen-centric government information platform
-                    that provides role-based government notifications,
-                    schemes, eligibility details, deadlines, PDF analysis
-                    and AI-powered assistance for Students, Farmers,
-                    Pensioners, Small Business Owners and Citizens.
-                </p>
-
-                <div class="tech-title">Technologies Used</div>
-
-                <div class="technologies">
-                    <span>Python</span>
-                    <span>Flask</span>
-                    <span>SQLAlchemy</span>
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-            </div>
-
-            <!-- PROJECT 4 -->
-
-            <div class="project-card">
-
-                <div class="project-icon">🚗</div>
-
-                <h2>AI-Life-Server</h2>
-
-                <p>
-                    An AI-based road safety project that uses computer
-                    vision to detect vehicles and support road safety
-                    and emergency response features.
-                </p>
-
-                <div class="tech-title">Technologies Used</div>
-
-                <div class="technologies">
-                    <span>Python</span>
-                    <span>Flask</span>
-                    <span>OpenCV</span>
-                    <span>YOLO</span>
-                </div>
-
-            </div>
-
+            <a class="demo-btn"
+               href="YOUR_SMARTAI_LIVE_URL"
+               target="_blank" rel="noopener noreferrer">
+                Live Demo ↗
+            </a>
         </div>
 
-    </section>
+        <!-- PROJECT 2 -->
 
-    <footer>
+        <div class="project-card">
+            <div class="project-icon">📰</div>
+            <h2>Fake News Detection</h2>
 
-        <p>© 2026 Bhavani | All Rights Reserved</p>
+            <p>
+                A machine learning project that analyzes news
+                content and classifies information as real or fake
+                using text processing and machine learning techniques.
+            </p>
 
-        <p>Designed with ❤️ using HTML and CSS</p>
+            <div class="tech-title">Technologies Used</div>
 
-    </footer>
+            <div class="technologies">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Machine Learning</span>
+                <span>TF-IDF</span>
+                <span>SQLite</span>
+            </div>
+
+            <a class="demo-btn"
+               href="YOUR_FAKE_NEWS_LIVE_URL"
+               target="_blank" rel="noopener noreferrer">
+                Live Demo ↗
+            </a>
+        </div>
+
+        <!-- PROJECT 3 -->
+
+        <div class="project-card">
+            <div class="project-icon">📢</div>
+            <h2>NammaNotice</h2>
+
+            <p>
+                A citizen-centric government information platform
+                that provides role-based government notifications,
+                schemes, eligibility details, deadlines, PDF analysis
+                and AI-powered assistance for Students, Farmers,
+                Pensioners, Small Business Owners and Citizens.
+            </p>
+
+            <div class="tech-title">Technologies Used</div>
+
+            <div class="technologies">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>SQLAlchemy</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a class="demo-btn"
+               href="YOUR_NAMMANOTICE_LIVE_URL"
+               target="_blank" rel="noopener noreferrer">
+                Live Demo ↗
+            </a>
+        </div>
+
+        <!-- PROJECT 4 -->
+
+        <div class="project-card">
+            <div class="project-icon">🚗</div>
+            <h2>AI-Life-Server</h2>
+
+            <p>
+                An AI-based road safety project that uses computer
+                vision to detect vehicles and support road safety
+                and emergency response features.
+            </p>
+
+            <div class="tech-title">Technologies Used</div>
+
+            <div class="technologies">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>OpenCV</span>
+                <span>YOLO</span>
+            </div>
+
+            <a class="demo-btn"
+               href="YOUR_AI_LIFE_SERVER_LIVE_URL"
+               target="_blank" rel="noopener noreferrer">
+                Live Demo ↗
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Bhavani | All Rights Reserved</p>
+    <p>Designed with ❤️ using HTML and CSS</p>
+</footer>
 
 </body>
-
 </html>
